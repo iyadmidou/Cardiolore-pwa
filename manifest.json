@@ -1,0 +1,26 @@
+{
+  "name": "CardioLore — Cardiologie",
+  "short_name": "CardioLore",
+  "description": "Application mobile-first pour internes de cardiologie : dossiers d'entrée, mots du jour, présentation visite et compte-rendu d'hospitalisation.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B1120",
+  "theme_color": "#DC2626",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
